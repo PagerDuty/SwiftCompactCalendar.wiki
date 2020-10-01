@@ -2,16 +2,8 @@ Welcome to the SwiftCompactCalendar wiki!
 
 ### Updating the Cocoapods version
 
-After you merge your PR with your changes, you'll need to push it up so that everyone can have access to it. In order to do this, ensure that you're registered. To register, in terminal run `$ pod trunk register EMAIL [YOUR_NAME]`.
-
-Next, you'll need to create a tag for it. You can do it either through github or running the commands in terminal:
-```
-$ git tag '0.0.1'
-$ git push --tags
-```
-
-Last, you can push it up by running
-`pod trunk push CompactCalendar.podspec`
+See these links for instructions: [maintaining a cocoapod](https://guides.cocoapods.org/making/making-a-cocoapod.html)
+[Registering with trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk)
 
 
 ### Troubleshooting
