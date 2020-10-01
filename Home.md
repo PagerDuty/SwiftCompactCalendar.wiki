@@ -2,7 +2,7 @@ Welcome to the SwiftCompactCalendar wiki!
 
 ### Updating the Cocoapods version
 
-See these links for instructions: [maintaining a cocoapod](https://guides.cocoapods.org/making/making-a-cocoapod.html)
+See these links for instructions: [maintaining a cocoapod](https://guides.cocoapods.org/making/making-a-cocoapod.html) and 
 [Registering with trunk](https://guides.cocoapods.org/making/getting-setup-with-trunk)
 
 
